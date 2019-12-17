@@ -4,9 +4,13 @@
 
 The aim of SUPRA is to turn ultrasound (US) systems from a black-box into a white-box. With that we mean the goal to substitute the processing that happens in closed US systems with open-source implementations. This facilitates the comparison of imaging components, as they can be compared with the same surrounding steps in place. By that, we reduce the number of variables and also unknowns for evaluations, which in turn helps to increase the reproducibility of research.
 
-Have a look at the slide-deck of the 1st SUPRA-con [here](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")!
-
 ![US pipeline](images/UsPipeline_color.png "A usual US pipeline")
+
+## Getting started
+
+For an introduction to the concepts behind SUPRA, have a look at the slide-deck of the 1st SUPRA-con [here](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")!
+
+[!<img src="images/SUPRA-CON_public_2019-12-04_preview.png" width="50%"/>](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")
 
 ## Why SUPRA is important to you
 We designed SUPRA around the following use-cases:
