@@ -8,9 +8,12 @@ The aim of SUPRA is to turn ultrasound (US) systems from a black-box into a whit
 
 ## Getting started
 
-For an introduction to the concepts behind SUPRA, have a look at the slide-deck of the 1st SUPRA-con [here](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")!
+For an introduction to the concepts behind SUPRA, have a look at the [recording](https://www.youtube.com/watch?v=dQkUSpV2CtE&list=PLWMNh90FOFSiGOA_VilmuRVqD_5goBrJq) or the [slides](files/SUPRA-CON_public_2019-12-04.pdf) of the 1st SUPRA-con!
 
-[!<img src="images/SUPRA-CON_public_2019-12-04_preview.png" width="50%"/>](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")
+[Recording Playlist](https://www.youtube.com/watch?v=dQkUSpV2CtE&list=PLWMNh90FOFSiGOA_VilmuRVqD_5goBrJq)  
+[<img src="images/SUPRA-CON_public_2019-12-04_preview.png" width="50%"/>](https://www.youtube.com/watch?v=dQkUSpV2CtE&list=PLWMNh90FOFSiGOA_VilmuRVqD_5goBrJq "SUPRA-con slides")
+
+[Slidedeck](files/SUPRA-CON_public_2019-12-04.pdf "SUPRA-con slides")
 
 ## Why SUPRA is important to you
 We designed SUPRA around the following use-cases:
